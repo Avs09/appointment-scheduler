@@ -47,6 +47,10 @@ src/utils/       Date, overlap and layout logic
 - **Late responses are ignored.** When switching weeks quickly, the first request can finish after the second one and show the wrong appointments.
 - **Dates are handled in local time.** `toISOString()` uses UTC, so in Colombia it would return the next day from 7 p.m. onwards.
 
+## Deployment
+
+The project is ready for Vercel. `vercel.json` sends every route to `index.html`, so links such as `/week/2027-01-04` also work when opened directly.
+
 ## Limitations
 
 The API is simulated. Changes live in memory and the sample data comes back on reload.
