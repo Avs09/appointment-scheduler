@@ -4,6 +4,8 @@ Weekly calendar for service businesses that book by chat and end up with two cli
 
 Built with React, React Router and CSS. The interface is in Spanish.
 
+[Live demo](https://appointment-scheduler-69cu.vercel.app)
+
 ![Weekly view with the appointments of three employees](docs/screenshot.png)
 
 ## Features
